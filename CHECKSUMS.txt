@@ -1,0 +1,5 @@
+# SHA-256 Checksums — TransGood Android APK Releases
+# Verifikasi di Windows PowerShell: Get-FileHash .\TransGood-v1.0.4.apk -Algorithm SHA256
+# Verifikasi di Linux / macOS:       sha256sum TransGood-v1.0.4.apk
+
+b538ef61cd5437b2a882720f4d32ebeb281109920698f61f977be3d37f77a7c7  TransGood-v1.0.4.apk
