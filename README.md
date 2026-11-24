@@ -9,7 +9,7 @@
 <p align="center">Pantau KRL Commuter, MRT Jakarta, LRT Jakarta &amp; Jabodebek, TransJakarta, JakLingko, Bikun UI, KAI Antarkota, hingga KCIC Whoosh dalam satu peta interaktif lengkap dengan mode Ride 3D, 400+ CCTV live, Momo Cuaca DKI 44 kecamatan, Momo Kuliner (8.262 tempat), 1.026 Taman &amp; RPTRA, Ketemuan 2–4 orang, cek saldo Kartu NFC, widget layar utama Android, dan alarm peron latar belakang.</p>
 
 <p align="center">
-  <a href="https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.4.apk"><img src="https://img.shields.io/badge/Unduh_APK_Android-v1.0.4-18181B?style=for-the-badge&logo=android&logoColor=3DDC84" height="36" alt="Unduh TransGood-v1.0.4.apk untuk Android"></a>
+  <a href="https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.5.apk"><img src="https://img.shields.io/badge/Unduh_APK_Android-v1.0.5-18181B?style=for-the-badge&logo=android&logoColor=3DDC84" height="36" alt="Unduh TransGood-v1.0.5.apk untuk Android"></a>
 </p>
 
 <p align="center">
@@ -115,9 +115,9 @@ Didesain untuk penggunaan satu tangan di peron dan di dalam rangkaian: dukungan 
 
 <img src="docs/brand/momo-peek.webp" width="240" align="right" alt="Momo si kucing stasiun TransGood mengintip membawa kartu transit KMT">
 
-### Android 8.0+ (`TransGood-v1.0.4.apk`)
+### Android 8.0+ (`TransGood-v1.0.5.apk`)
 
-1. **[Unduh TransGood-v1.0.4.apk](https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.4.apk)** secara langsung (`27,12 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
+1. **[Unduh TransGood-v1.0.5.apk](https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.5.apk)** secara langsung (`27,12 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
 2. Buka berkas dari notifikasi unduhan Android atau aplikasi *Files*.
 3. Bila diminta konfirmasi pemasangan dari sumber di luar Play Store, ketuk **Setelan → Izinkan dari sumber ini**, lalu pilih **Pasang**.
 4. Buka ikon **TransGood** berlogo monogram **T** di layar utama. Izinkan notifikasi (untuk alarm stasiun, pengingat hujan Momo Cuaca, dan notifikasi update rilis baru) serta pilih kecamatan pantauan DKI Jakarta atau lewati sesuai kebutuhan.
@@ -135,11 +135,11 @@ Verifikasi keaslian berkas sebelum memasang dengan memeriksa kecocokan checksum 
 |---|---|
 | Website Resmi | **[https://transgood.app](https://transgood.app)** |
 | Nama Aplikasi &amp; Paket | **TransGood** (`com.alfarisiazmir.transgood`) |
-| Berkas APK | `TransGood-v1.0.4.apk` |
-| Versi | `1.0.4` (`versionCode 7`) |
-| Ukuran Berkas | **27,12 MB** (`28.438.225` byte) |
+| Berkas APK | `TransGood-v1.0.5.apk` |
+| Versi | `1.0.5` (`versionCode 8`) |
+| Ukuran Berkas | **27,12 MB** (`28.438.581` byte) |
 | Kompatibilitas OS | Android 8.0 Oreo (`API 26`) s.d. Android 16 (`API 36`) |
-| SHA-256 (`v1.0.4`) | `b538ef61cd5437b2a882720f4d32ebeb281109920698f61f977be3d37f77a7c7` |
+| SHA-256 (`v1.0.5`) | `0ff492ac9673562d7cda246f87e34cafdd9670253d3f1c5e46808334f435e246` |
 | Perubahan Versi | Lihat [CHANGELOG.md](CHANGELOG.md) |
 
 ## Privasi &amp; Sumber Data
