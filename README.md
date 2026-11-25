@@ -4,18 +4,22 @@
 
 <h1 align="center">TransGood</h1>
 
-<h3 align="center">Peta komuter &amp; radar transit 3D Jabodetabek untuk Android</h3>
+<h3 align="center">Peta komuter &amp; radar transit 3D Jabodetabek untuk Android &amp; iOS</h3>
 
-<p align="center">Pantau KRL Commuter, MRT Jakarta, LRT Jakarta &amp; Jabodebek, TransJakarta, JakLingko, Bikun UI, KAI Antarkota, hingga KCIC Whoosh dalam satu peta interaktif lengkap dengan mode Ride 3D, 400+ CCTV live, Momo Cuaca DKI 44 kecamatan, Momo Kuliner (8.262 tempat), 1.026 Taman &amp; RPTRA, Ketemuan 2–4 orang, cek saldo Kartu NFC, widget layar utama Android, dan alarm peron latar belakang.</p>
+<p align="center">Pantau KRL Commuter, MRT Jakarta, LRT Jakarta &amp; Jabodebek, TransJakarta, JakLingko, Bikun UI, KAI Antarkota, hingga KCIC Whoosh dalam satu peta interaktif lengkap dengan mode Ride 3D, 400+ CCTV live, Momo Cuaca BMKG (44 kec. DKI + 13 koridor Bodetabek), Momo Kuliner (8.262 tempat), 1.026 Taman &amp; RPTRA, Ketemuan 2–4 orang, cek saldo Kartu NFC, widget layar utama, dan alarm peron latar belakang.</p>
 
 <p align="center">
-  <a href="https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.5.apk"><img src="https://img.shields.io/badge/Unduh_APK_Android-v1.0.5-18181B?style=for-the-badge&logo=android&logoColor=3DDC84" height="36" alt="Unduh TransGood-v1.0.5.apk untuk Android"></a>
+  <a href="https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.6.apk"><img src="https://img.shields.io/badge/Unduh_APK_Android-v1.0.6-18181B?style=for-the-badge&logo=android&logoColor=3DDC84" height="36" alt="Unduh TransGood-v1.0.6.apk untuk Android"></a>
+  &nbsp;
+  <a href="https://github.com/farishhz/transgood-android/releases/tag/ios-v1.0.5"><img src="https://img.shields.io/badge/TransGood_iOS-ios--v1.0.5-0F294A?style=for-the-badge&logo=apple&logoColor=white" height="36" alt="Unduh TransGood iOS IPA"></a>
 </p>
 
 <p align="center">
   <a href="https://transgood.app"><b>Website</b></a>
   &nbsp;·&nbsp;
   <a href="#fitur">Fitur</a>
+  &nbsp;·&nbsp;
+  <a href="#ios">iOS</a>
   &nbsp;·&nbsp;
   <a href="#pasang-apk">Pasang APK</a>
   &nbsp;·&nbsp;
@@ -29,15 +33,16 @@
 <p align="center">
   <a href="https://github.com/farishhz/transgood-android/releases/latest"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=rilis&color=00A19A" height="20" alt="Rilis terbaru"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white" height="20" alt="Android 8.0+">
-  <img src="https://img.shields.io/badge/ukuran-27.12_MB-18181B" height="20" alt="Ukuran 27.12 MB">
+  <img src="https://img.shields.io/badge/iOS-iPhone-0F294A?logo=apple&logoColor=white" height="20" alt="TransGood iOS">
+  <img src="https://img.shields.io/badge/ukuran_APK-27.12_MB-18181B" height="20" alt="Ukuran 27.12 MB">
   <img src="https://img.shields.io/badge/jaringan-7_terintegrasi-E30A16" height="20" alt="7 jaringan terintegrasi">
 </p>
 
 <p align="center">
-  <img src="docs/media/hero.webp" width="880" alt="TransGood di Android: tampilan peta 3D siang dan malam bersama Momo si kucing stasiun">
+  <img src="docs/media/showcase-banner.png" width="920" alt="TransGood Showcase: Peta live KRL, alarm turun anti-bablas, Jelajah 7 moda, rencana rute, Momo Cuaca BMKG, dan cek saldo kartu NFC">
 </p>
 
-<p align="center"><sub>Gratis 100% &nbsp;·&nbsp; Web (transgood.app) &amp; Android APK &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Akun</sub></p>
+<p align="center"><sub>Gratis 100% &nbsp;·&nbsp; Web (transgood.app), Android APK &amp; iOS &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Akun</sub></p>
 
 <p align="center"><sub>Memperbarui versi langsung di dalam aplikasi maupun lewat rilis APK terbaru tetap mempertahankan kartu, halte &amp; rute favoritmu.</sub></p>
 
@@ -51,7 +56,7 @@
   <img src="docs/media/every-train.webp" width="880" alt="Layar posisi KRL live KA 1404, papan kedatangan stasiun 38 kereta, dan perencana rute multi-moda">
 </p>
 
-Lebih dari **5.700 armada dan jadwal perjalanan aktif** tersedia di dataset Jabodetabek. Secara bawaan (**Fokus Utama**), peta menyorot koridor kereta (**KRL, MRT, LRT Jabodebek/Jakarta, KA Antarkota, Whoosh**) & **TransJakarta BRT/Non-BRT** agar layar tetap bersih dan fokus; aktifkan lapisan **JakLingko / Mikrotrans** kapan saja dari panel **Tampilan Peta**. Ketuk kereta atau jelajahi **Tab Rute** lengkap dengan katalog **Kereta · Menurut jadwal** dan kalibrasi jam WIB presisi tinggi, lalu susun rute gabungan **KRL + MRT + LRT + TransJakarta + jalan kaki** dalam satu layar.
+Lebih dari **5.700 armada dan jadwal perjalanan aktif** tersedia di dataset Jabodetabek. Secara bawaan (**Fokus Utama**), peta menyorot koridor kereta (**KRL, MRT, LRT Jabodebek/Jakarta, KA Antarkota, Whoosh**) &amp; **TransJakarta BRT/Non-BRT** agar layar tetap bersih dan fokus; aktifkan lapisan **JakLingko / Mikrotrans** kapan saja dari panel **Tampilan Peta**. Ketuk kereta atau jelajahi **Tab Rute** lengkap dengan katalog **Kereta · Menurut jadwal** dan kalibrasi jam WIB presisi tinggi, lalu susun rute gabungan **KRL + MRT + LRT + TransJakarta + jalan kaki** dalam satu layar.
 
 ### Peta kota 3D &amp; 13 terowongan bawah tanah
 
@@ -67,18 +72,18 @@ Bangunan, lintasan layang *viaduct*, hingga **13 segmen terowongan bawah tanah**
   <img src="docs/media/route-alarm.webp" width="880" alt="Alarm turun latar belakang bersama Momo dan layar pantauan 400+ CCTV jalan raya Jakarta">
 </p>
 
-* **Alarm Turun Native (`BoardingAlarmService`):** Setel pengingat sebelum berangkat dan matikan layar dengan tenang—notifikasi dan getaran sistem Android tetap aktif berbunyi sebelum tiba di stasiun tujuan.
+* **Alarm Turun Native (`BoardingAlarmService`):** Setel pengingat sebelum berangkat dan matikan layar dengan tenang—notifikasi dan getaran sistem tetap aktif berbunyi sebelum tiba di stasiun tujuan.
 * **400+ CCTV Live:** Cek kondisi lalu lintas aktual Simpang Semanggi, Sudirman, Gatot Subroto, hingga koridor TransJakarta langsung di peta sebelum memutuskan moda tercepat.
 
-### Momo Cuaca DKI &amp; Widget Layar Utama Android
+### Momo Cuaca BMKG-First &amp; Widget Layar Utama
 
 <p align="center">
   <img src="docs/media/momo-cuaca.webp" width="880" alt="Momo Cuaca DKI Jakarta 44 kecamatan, widget layar utama Momo Cuaca berlatar gradasi langit, dan sebaran wilayah DKI Jakarta">
 </p>
 
-* **Deteksi &amp; Prakiraan 44 Kecamatan DKI Jakarta:** Overlay peta zona hujan langsung di atas jalur komuter dengan data resmi **BMKG (ADM4 &amp; CAP Nowcast)** terkalibrasi, **Open-Meteo**, dan lapisan radar Doppler **RainViewer**. Dilengkapi tab **Radar Kini**, **3 Hari**, serta perencana cuaca perjalanan **Mau Pergi?** yang merekomendasikan transit tertutup saat berpotensi hujan.
-* **Pengingat Hujan Otomatis di Latar:** *Onboarding* 3 langkah interaktif mengizinkan pengingat payung dan peringatan cuaca ekstrem BMKG via **FCM**, **WorkManager**, serta alarm native (`MomoWeatherSyncWorker`, `MomoWeatherAlarmReceiver`), tetap berjaga walau aplikasi ditutup.
-* **Dua Widget Layar Utama Native (`4×2`):** Sematkan **Widget Momo Cuaca (`4×2`)** berlatar ilustrasi pemandangan langit & Momo dinamis (`Cerah`, `Berawan`, `Hujan`, `Badai`, `Malam`) yang sinkron langsung dengan data BMKG di aplikasi lengkap dengan 5 slot per jam (`Skrg` + 4 jam ke depan), serta **Widget Momo Jadwal (`4×2`)** berlatar ilustrasi gambar tangan **KRL CRRC Seri CLI-125** edisi Siang & Malam dengan panel frosted rapat tanpa celah, lencana warna tiap lin, dan tombol ganti stasiun cepat.
+* **BMKG-First 44 Kecamatan DKI &amp; 13 Koridor Jabodetabek (`v1.0.6`):** Suhu, kelembapan, angin, dan kondisi cuaca tiap kecamatan diambil langsung dari ADM4 resmi BMKG — tidak lagi menumpang 6 titik kota/kabupaten. Dilengkapi perbaikan akurasi warna radar **RainViewer**, pencocokan poligon Peringatan Dini **CAP Nowcast BMKG**, auto-refresh 3 menit, tab **Radar Kini**, **3 Hari**, serta perencana **Mau Pergi?**.
+* **Pengingat Hujan Otomatis di Latar:** *Onboarding* 3 langkah interaktif mengizinkan pengingat payung dan peringatan cuaca ekstrem BMKG via **FCM** serta penjadwal latar (`MomoWeatherSyncWorker`, `MomoWeatherAlarmReceiver`), tetap berjaga walau aplikasi ditutup dan tersinkron penuh dengan endpoint BMKG-first.
+* **Dua Widget Layar Utama Native (`4×2`):** Sematkan **Widget Momo Cuaca (`4×2`)** berlatar ilustrasi pemandangan langit &amp; Momo dinamis (`Cerah`, `Berawan`, `Hujan`, `Badai`, `Malam`) lengkap dengan 5 slot per jam (`Skrg` + 4 jam ke depan), serta **Widget Momo Jadwal (`4×2`)** berlatar ilustrasi gambar tangan **KRL CRRC Seri CLI-125** edisi Siang &amp; Malam dengan panel frosted rapat tanpa celah, lencana warna tiap lin, dan tombol ganti stasiun cepat.
 
 ### Ketemuan, 8.262 Kuliner, Bikun UI, Kartu NFC &amp; 1.026 Taman
 
@@ -91,6 +96,17 @@ Bangunan, lintasan layang *viaduct*, hingga **13 segmen terowongan bawah tanah**
 * **Halte &amp; Jadwal Bikun UI:** Peta koridor Rute Merah &amp; Biru Kampus UI Depok beserta 17 halte dan foto lokasi.
 * **Ketemuan (2–4 Orang):** Hitung ribuan titik jalan raya dan rute antar-moda untuk menentukan kafe, mal, atau tempat temu paling adil bagi semua orang beserta rincian perjalanan per orang dan tautan bagikan cepat ke WhatsApp.
 * **1.026 Taman &amp; RPTRA Jabodetabek:** Poligon ruang hijau kota, RPTRA, dan hutan kota lengkap dengan foto lokasi, luas area, serta daftar halte dan stasiun TransGood terdekat.
+
+<a id="ios"></a>
+### Kini Tersedia untuk iOS (`ios-v1.0.5`)
+
+<p align="center">
+  <img src="docs/media/ios-showcase.png" width="920" alt="TransGood untuk iOS: tampilan Beranda terang, Mode Malam, Momo Cuaca, dan Kartu Transit NFC di iPhone">
+</p>
+
+**TransGood untuk iOS** hadir untuk pengguna iPhone membawa peta transit live 7 jaringan Jabodetabek, **Mode Malam**, **Momo Cuaca**, notifikasi peron, **Widget Layar Utama**, serta pembaca **Kartu Transit NFC** (`CoreNFC`) dalam balutan navigasi native iOS yang ringan.
+
+* **[Unduh `TransGood-v1.0.5-ios-unsigned.ipa`](https://github.com/farishhz/transgood-android/releases/download/ios-v1.0.5/TransGood-v1.0.5-ios-unsigned.ipa)** (`25,06 MB` · Prarilis IPA *unsigned* — pasang di iPhone menggunakan **AltStore**, **SideStore**, atau **Sideloadly**).
 
 ### Dibuat nyaman di dalam kereta &amp; update langsung di APK
 
@@ -105,42 +121,44 @@ Didesain untuk penggunaan satu tangan di peron dan di dalam rangkaian: dukungan 
 <table>
 <tr>
 <td align="center" width="25%"><h3>27,12 MB</h3>APK termasuk peta vektor offline Jabodetabek–Whoosh</td>
-<td align="center" width="25%"><h3>Android Native</h3>widget, NFC kartu &amp; alarm latar saat layar mati</td>
+<td align="center" width="25%"><h3>Android &amp; iOS</h3>widget layar utama, NFC kartu &amp; alarm latar</td>
 <td align="center" width="25%"><h3>7 Jaringan</h3>KRL, MRT, LRT, TJ, JakLingko, Bikun, KAI, Whoosh</td>
 <td align="center" width="25%"><h3>0</h3>akun, iklan, atau biaya langganan</td>
 </tr>
 </table>
 
+<a id="pasang-apk"></a>
 ## Pasang APK
 
 <img src="docs/brand/momo-peek.webp" width="240" align="right" alt="Momo si kucing stasiun TransGood mengintip membawa kartu transit KMT">
 
-### Android 8.0+ (`TransGood-v1.0.5.apk`)
+### Android 8.0+ (`TransGood-v1.0.6.apk`)
 
-1. **[Unduh TransGood-v1.0.5.apk](https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.5.apk)** secara langsung (`27,12 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
+1. **[Unduh TransGood-v1.0.6.apk](https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.6.apk)** secara langsung (`27,12 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
 2. Buka berkas dari notifikasi unduhan Android atau aplikasi *Files*.
 3. Bila diminta konfirmasi pemasangan dari sumber di luar Play Store, ketuk **Setelan → Izinkan dari sumber ini**, lalu pilih **Pasang**.
-4. Buka ikon **TransGood** berlogo monogram **T** di layar utama. Izinkan notifikasi (untuk alarm stasiun, pengingat hujan Momo Cuaca, dan notifikasi update rilis baru) serta pilih kecamatan pantauan DKI Jakarta atau lewati sesuai kebutuhan.
+4. Buka ikon **TransGood** berlogo monogram **T** di layar utama. Izinkan notifikasi (untuk alarm stasiun, pengingat hujan Momo Cuaca, dan notifikasi update rilis baru) serta pilih kecamatan pantauan DKI Jakarta atau koridor Jabodetabek.
 5. *(Opsional)* Sematkan **Widget Momo Cuaca** dan **Widget Momo Jadwal** langsung ke layar utama HP Android dari panel widget perangkat atau menu *Notifikasi &amp; Daerahku* di dalam Momo Cuaca.
 
-> **Pembaruan langsung di dalam aplikasi:** APK ini ditandatangani dengan keystore rilis resmi TransGood. Saat versi baru terbit, kamu akan mendapat notifikasi realtime atau bisa memeriksanya lewat avatar **Momo → Sumber data dan privasi → Cek Pembaruan** untuk mengunduh dan memasang APK langsung di aplikasi (kartu tersimpan, stasiun, &amp; rute favoritmu tetap aman).
+> **Pembaruan langsung di dalam aplikasi:** APK ini ditandatangani dengan keystore rilis resmi TransGood. Saat versi baru terbit, kamu akan mendapat notifikasi realtime atau bisa memeriksanya lewat avatar **Momo → Cek Pembaruan** untuk mengunduh dan memasang APK langsung di aplikasi (kartu tersimpan, stasiun, &amp; rute favoritmu tetap aman).
 
 <br clear="all">
 
+<a id="spesifikasi"></a>
 ## Spesifikasi
 
 Verifikasi keaslian berkas sebelum memasang dengan memeriksa kecocokan checksum di bawah ini (daftar lengkap tiap versi juga tersedia di [CHECKSUMS.txt](CHECKSUMS.txt)):
 
-| Parameter | Detail Resmi Rilis |
-|---|---|
-| Website Resmi | **[https://transgood.app](https://transgood.app)** |
-| Nama Aplikasi &amp; Paket | **TransGood** (`com.alfarisiazmir.transgood`) |
-| Berkas APK | `TransGood-v1.0.5.apk` |
-| Versi | `1.0.5` (`versionCode 8`) |
-| Ukuran Berkas | **27,12 MB** (`28.438.581` byte) |
-| Kompatibilitas OS | Android 8.0 Oreo (`API 26`) s.d. Android 16 (`API 36`) |
-| SHA-256 (`v1.0.5`) | `0ff492ac9673562d7cda246f87e34cafdd9670253d3f1c5e46808334f435e246` |
-| Perubahan Versi | Lihat [CHANGELOG.md](CHANGELOG.md) |
+| Parameter | Detail Resmi Rilis Android | Detail Prarilis iOS |
+|---|---|---|
+| Website Resmi | **[https://transgood.app](https://transgood.app)** | **[https://transgood.app](https://transgood.app)** |
+| Nama Aplikasi &amp; Paket | **TransGood** (`com.alfarisiazmir.transgood`) | **TransGood** (`ios-v1.0.5`) |
+| Berkas Rilis | `TransGood-v1.0.6.apk` | `TransGood-v1.0.5-ios-unsigned.ipa` |
+| Versi | `1.0.6` (`versionCode 9`) | `1.0.5` (*unsigned IPA*) |
+| Ukuran Berkas | **27,12 MB** (`28.440.161` byte) | **25,06 MB** (`26.272.140` byte) |
+| Kompatibilitas OS | Android 8.0 (`API 26`) s.d. Android 16 (`API 36`) | iOS (pasang via AltStore / SideStore / Sideloadly) |
+| SHA-256 | `c8aa096168704110b73ad0c5aa9c1df7f42b7efc2c68e03f2922e1d9981c1d5e` | `22ae10b32321fd3be4348200f538603b7968ab602aff13c83b1ced41387470df` |
+| Perubahan Versi | Lihat [CHANGELOG.md](CHANGELOG.md) | Lihat [CHANGELOG.md](CHANGELOG.md) |
 
 ## Privasi &amp; Sumber Data
 
@@ -180,4 +198,4 @@ Ya. Selama izin notifikasi diaktifkan (dan penghemat baterai tidak membatasi apl
 
 ---
 
-<p align="center"><sub>© 2026 TransGood · <a href="https://transgood.app">transgood.app</a> · Repositori distribusi biner &amp; catatan rilis resmi APK Android TransGood.</sub></p>
+<p align="center"><sub>© 2026 TransGood · <a href="https://transgood.app">transgood.app</a> · Repositori distribusi biner &amp; catatan rilis resmi TransGood.</sub></p>
