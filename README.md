@@ -9,9 +9,9 @@
 <p align="center">Pantau KRL Commuter, MRT Jakarta, LRT Jakarta &amp; Jabodebek, TransJakarta, JakLingko, Bikun UI, KAI Antarkota, hingga KCIC Whoosh dalam satu peta interaktif lengkap dengan mode Ride 3D, 400+ CCTV live, Momo Cuaca BMKG (44 kec. DKI + 13 koridor Bodetabek), Momo Kuliner (8.262 tempat), 1.026 Taman &amp; RPTRA, Ketemuan 2–4 orang, cek saldo Kartu NFC, widget layar utama, dan alarm peron latar belakang.</p>
 
 <p align="center">
-  <a href="https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.6.apk"><img src="https://img.shields.io/badge/Unduh_APK_Android-v1.0.6-18181B?style=for-the-badge&logo=android&logoColor=3DDC84" height="36" alt="Unduh TransGood-v1.0.6.apk untuk Android"></a>
+  <a href="https://transgood.app/api/download?platform=android"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=Unduh%20APK%20Android&logo=android&logoColor=3DDC84&color=18181B&style=for-the-badge" height="36" alt="Unduh APK Android terbaru TransGood"></a>
   &nbsp;
-  <a href="https://github.com/farishhz/transgood-android/releases/tag/ios-v1.0.5"><img src="https://img.shields.io/badge/TransGood_iOS-ios--v1.0.5-0F294A?style=for-the-badge&logo=apple&logoColor=white" height="36" alt="Unduh TransGood iOS IPA"></a>
+  <a href="https://transgood.app/api/download?platform=ios"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&filter=ios-v*&label=TransGood%20iOS&logo=apple&logoColor=white&color=0F294A&style=for-the-badge" height="36" alt="Unduh IPA iOS terbaru TransGood"></a>
 </p>
 
 <p align="center">
@@ -33,8 +33,8 @@
 <p align="center">
   <a href="https://github.com/farishhz/transgood-android/releases/latest"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=rilis&color=00A19A" height="20" alt="Rilis terbaru"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white" height="20" alt="Android 8.0+">
-  <img src="https://img.shields.io/badge/iOS-iPhone-0F294A?logo=apple&logoColor=white" height="20" alt="TransGood iOS">
-  <img src="https://img.shields.io/badge/ukuran_APK-27.12_MB-18181B" height="20" alt="Ukuran 27.12 MB">
+  <a href="https://github.com/farishhz/transgood-android/releases"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&filter=ios-v*&label=iOS&logo=apple&logoColor=white&color=0F294A" height="20" alt="TransGood iOS terbaru"></a>
+  <img src="https://img.shields.io/badge/ukuran_APK-27.15_MB-18181B" height="20" alt="Ukuran 27.15 MB">
   <img src="https://img.shields.io/badge/jaringan-7_terintegrasi-E30A16" height="20" alt="7 jaringan terintegrasi">
 </p>
 
@@ -98,7 +98,7 @@ Bangunan, lintasan layang *viaduct*, hingga **13 segmen terowongan bawah tanah**
 * **1.026 Taman &amp; RPTRA Jabodetabek:** Poligon ruang hijau kota, RPTRA, dan hutan kota lengkap dengan foto lokasi, luas area, serta daftar halte dan stasiun TransGood terdekat.
 
 <a id="ios"></a>
-### Kini Tersedia untuk iOS (`ios-v1.0.5`)
+### Kini Tersedia untuk iOS (`ios-v1.0.7`)
 
 <p align="center">
   <img src="docs/media/ios-showcase.png" width="920" alt="TransGood untuk iOS: tampilan Beranda terang, Mode Malam, Momo Cuaca, dan Kartu Transit NFC di iPhone">
@@ -106,7 +106,7 @@ Bangunan, lintasan layang *viaduct*, hingga **13 segmen terowongan bawah tanah**
 
 **TransGood untuk iOS** hadir untuk pengguna iPhone membawa peta transit live 7 jaringan Jabodetabek, **Mode Malam**, **Momo Cuaca**, notifikasi peron, **Widget Layar Utama**, serta pembaca **Kartu Transit NFC** (`CoreNFC`) dalam balutan navigasi native iOS yang ringan.
 
-* **[Unduh `TransGood-v1.0.5-ios-unsigned.ipa`](https://github.com/farishhz/transgood-android/releases/download/ios-v1.0.5/TransGood-v1.0.5-ios-unsigned.ipa)** (`25,06 MB` · Prarilis IPA *unsigned* — pasang di iPhone menggunakan **AltStore**, **SideStore**, atau **Sideloadly**).
+* **[Unduh IPA iOS Terbaru (`TransGood-v1.0.7-ios-unsigned.ipa`)](https://transgood.app/api/download?platform=ios)** (`25,11 MB` · Prarilis IPA *unsigned* — pasang di iPhone menggunakan **AltStore**, **SideStore**, atau **Sideloadly**).
 
 ### Dibuat nyaman di dalam kereta &amp; update langsung di APK
 
@@ -120,7 +120,7 @@ Didesain untuk penggunaan satu tangan di peron dan di dalam rangkaian: dukungan 
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>27,12 MB</h3>APK termasuk peta vektor offline Jabodetabek–Whoosh</td>
+<td align="center" width="25%"><h3>27,15 MB</h3>APK termasuk peta vektor offline Jabodetabek–Whoosh</td>
 <td align="center" width="25%"><h3>Android &amp; iOS</h3>widget layar utama, NFC kartu &amp; alarm latar</td>
 <td align="center" width="25%"><h3>7 Jaringan</h3>KRL, MRT, LRT, TJ, JakLingko, Bikun, KAI, Whoosh</td>
 <td align="center" width="25%"><h3>0</h3>akun, iklan, atau biaya langganan</td>
@@ -132,9 +132,9 @@ Didesain untuk penggunaan satu tangan di peron dan di dalam rangkaian: dukungan 
 
 <img src="docs/brand/momo-peek.webp" width="240" align="right" alt="Momo si kucing stasiun TransGood mengintip membawa kartu transit KMT">
 
-### Android 8.0+ (`TransGood-v1.0.6.apk`)
+### Android 8.0+ (`TransGood-v1.0.7.apk`)
 
-1. **[Unduh TransGood-v1.0.6.apk](https://github.com/farishhz/transgood-android/releases/latest/download/TransGood-v1.0.6.apk)** secara langsung (`27,12 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
+1. **[Unduh APK Android Terbaru (`TransGood-v1.0.7.apk`)](https://transgood.app/api/download?platform=android)** secara langsung (`27,15 MB`), atau kunjungi portal resmi **[transgood.app](https://transgood.app)** / [halaman Releases](https://github.com/farishhz/transgood-android/releases).
 2. Buka berkas dari notifikasi unduhan Android atau aplikasi *Files*.
 3. Bila diminta konfirmasi pemasangan dari sumber di luar Play Store, ketuk **Setelan → Izinkan dari sumber ini**, lalu pilih **Pasang**.
 4. Buka ikon **TransGood** berlogo monogram **T** di layar utama. Izinkan notifikasi (untuk alarm stasiun, pengingat hujan Momo Cuaca, dan notifikasi update rilis baru) serta pilih kecamatan pantauan DKI Jakarta atau koridor Jabodetabek.
@@ -152,12 +152,12 @@ Verifikasi keaslian berkas sebelum memasang dengan memeriksa kecocokan checksum 
 | Parameter | Detail Resmi Rilis Android | Detail Prarilis iOS |
 |---|---|---|
 | Website Resmi | **[https://transgood.app](https://transgood.app)** | **[https://transgood.app](https://transgood.app)** |
-| Nama Aplikasi &amp; Paket | **TransGood** (`com.alfarisiazmir.transgood`) | **TransGood** (`ios-v1.0.5`) |
-| Berkas Rilis | `TransGood-v1.0.6.apk` | `TransGood-v1.0.5-ios-unsigned.ipa` |
-| Versi | `1.0.6` (`versionCode 9`) | `1.0.5` (*unsigned IPA*) |
-| Ukuran Berkas | **27,12 MB** (`28.440.161` byte) | **25,06 MB** (`26.272.140` byte) |
+| Nama Aplikasi &amp; Paket | **TransGood** (`com.alfarisiazmir.transgood`) | **TransGood** (`ios-v1.0.7`) |
+| Berkas Rilis | `TransGood-v1.0.7.apk` | `TransGood-v1.0.7-ios-unsigned.ipa` |
+| Versi | `1.0.7` (`versionCode 11`) | `1.0.7` (*unsigned IPA*) |
+| Ukuran Berkas | **27,15 MB** (`28.471.241` byte) | **25,11 MB** (`26.328.770` byte) |
 | Kompatibilitas OS | Android 8.0 (`API 26`) s.d. Android 16 (`API 36`) | iOS (pasang via AltStore / SideStore / Sideloadly) |
-| SHA-256 | `c8aa096168704110b73ad0c5aa9c1df7f42b7efc2c68e03f2922e1d9981c1d5e` | `22ae10b32321fd3be4348200f538603b7968ab602aff13c83b1ced41387470df` |
+| SHA-256 | `301c3618df7c327af04e5d7beaf20b99b9c930603fcc909c4436dc759a20eb62` | `ffa0fa0703adc925c16a67f6bec031229fb82b9b3ceca7d453291def617f0bc8` |
 | Perubahan Versi | Lihat [CHANGELOG.md](CHANGELOG.md) | Lihat [CHANGELOG.md](CHANGELOG.md) |
 
 ## Privasi &amp; Sumber Data
