@@ -9,9 +9,9 @@
 <p align="center">Pantau KRL Commuter, MRT Jakarta, LRT Jakarta &amp; Jabodebek, TransJakarta, JakLingko, Bikun UI, KAI Antarkota, hingga KCIC Whoosh dalam satu peta interaktif lengkap dengan mode Ride 3D, 400+ CCTV live, Momo Cuaca BMKG (44 kec. DKI + 13 koridor Bodetabek), Momo Kuliner (8.262 tempat), 1.026 Taman &amp; RPTRA, Ketemuan 2–4 orang, cek saldo Kartu NFC, widget layar utama, dan alarm peron latar belakang.</p>
 
 <p align="center">
-  <a href="https://transgood.app/api/download?platform=android"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=Unduh%20APK%20Android&logo=android&logoColor=3DDC84&color=18181B&style=for-the-badge" height="36" alt="Unduh APK Android terbaru TransGood"></a>
+  <a href="https://transgood.app/api/download?platform=android"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=Unduh%20APK%20Android&amp;logo=android&amp;logoColor=3DDC84&amp;color=18181B&amp;style=for-the-badge" height="36" alt="Unduh APK Android terbaru TransGood"></a>
   &nbsp;
-  <a href="https://transgood.app/api/download?platform=ios"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&filter=ios-v*&label=TransGood%20iOS&logo=apple&logoColor=white&color=0F294A&style=for-the-badge" height="36" alt="Unduh IPA iOS terbaru TransGood"></a>
+  <a href="https://transgood.app/api/download?platform=ios"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&amp;filter=ios-v%2A&amp;label=TransGood%20iOS&amp;logo=apple&amp;logoColor=white&amp;color=0F294A&amp;style=for-the-badge" height="36" alt="Unduh IPA iOS terbaru TransGood"></a>
 </p>
 
 <p align="center">
@@ -31,11 +31,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/farishhz/transgood-android/releases/latest"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=rilis&color=00A19A" height="20" alt="Rilis terbaru"></a>
-  <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white" height="20" alt="Android 8.0+">
-  <a href="https://github.com/farishhz/transgood-android/releases"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&filter=ios-v*&label=iOS&logo=apple&logoColor=white&color=0F294A" height="20" alt="TransGood iOS terbaru"></a>
-  <img src="https://img.shields.io/badge/ukuran_APK-27.15_MB-18181B" height="20" alt="Ukuran 27.15 MB">
-  <img src="https://img.shields.io/badge/jaringan-7_terintegrasi-E30A16" height="20" alt="7 jaringan terintegrasi">
+  <a href="https://github.com/farishhz/transgood-android/releases/latest"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?label=rilis&amp;color=00A19A" height="20" alt="Rilis terbaru"></a>
+  <img src="docs/badges/android-min.svg" height="20" alt="Android 8.0+">
+  <a href="https://github.com/farishhz/transgood-android/releases"><img src="https://img.shields.io/github/v/release/farishhz/transgood-android?include_prereleases&amp;filter=ios-v%2A&amp;label=iOS&amp;logo=apple&amp;logoColor=white&amp;color=0F294A" height="20" alt="TransGood iOS terbaru"></a>
+  <img src="docs/badges/apk-size.svg" height="20" alt="Ukuran 27.15 MB">
+  <img src="docs/badges/jaringan.svg" height="20" alt="7 jaringan terintegrasi">
 </p>
 
 <p align="center">
